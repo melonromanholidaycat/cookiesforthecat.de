@@ -12,19 +12,6 @@ SOURCE;VALUE=URI:https://www.cookiesforthecat.de/termine/kalender.ics
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Finnegan Irish Pub
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
-DTSTAMP:20261121T000000Z
-UID:2026-11-21-finnegan-irish-pub@cookiesforthecat.de
-DESCRIPTION:Unser jährliches Konzert im Finnegan. Die Musik spielt im Kel
- ler\, der so überzeugend als irisch-deutscher Pub gestaltet ist\, wie man
-  sich’s nur wünschen kann.\n\nhttps://www.instagram.com/irish_pub_finne
- gan_hl/?hl=de
-LOCATION:Mengstraße 42\, 23552 Lübeck
-URL:https://www.instagram.com/irish_pub_finnegan_hl/?hl=de
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:private Veranstaltung
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129

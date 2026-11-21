@@ -1,16 +1,5 @@
 [
   {
-    "datum": "2026-11-21",
-    "zeit": "21:00",
-    "ort": "Finnegan Irish Pub",
-    "ort_link": "https://www.instagram.com/irish_pub_finnegan_hl/?hl=de",
-    "adresse": "Mengstraße 42 · 23552 Lübeck",
-    "text": [
-      "Unser jährliches Konzert im Finnegan. Die Musik spielt im Keller, der so überzeugend als irisch-deutscher Pub gestaltet ist, wie man sich’s nur wünschen kann."
-    ],
-    "privat": false
-  },
-  {
     "datum": "2026-11-28",
     "zeit": null,
     "ort": "private Veranstaltung",
