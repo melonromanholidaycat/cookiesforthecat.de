@@ -41,6 +41,9 @@ who maintains it.
 GitHub Pages, deploy from branch `main`, directory `/`. A merge to `main` is a
 deploy. There is no CI to configure beyond the calendar sync.
 
+[CLOUDFLARE.md](CLOUDFLARE.md) describes the draft assets-only Cloudflare
+deployment configuration and the settings for testing it before migration.
+
 ## Editing
 
 Header and footer are identical on every page. Changing them means changing
