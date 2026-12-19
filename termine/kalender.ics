@@ -12,20 +12,6 @@ SOURCE;VALUE=URI:https://www.cookiesforthecat.de/termine/kalender.ics
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Windmühle Siebenbäumen
-DTSTART:20261218T183000Z
-DTEND:20261218T203000Z
-DTSTAMP:20261218T000000Z
-UID:2026-12-18-windmuehle-siebenbaeumen@cookiesforthecat.de
-DESCRIPTION:Das Weihnachtskonzert. Zuerst spielen wir unser Programm\, in 
- dem sich auch bekannte und unbekannte Weihnachtslieder finden. Danach sind
-  die Zuschauer dran\, mit uns zusammen in Weihnachtsstimmung zu kommen\, w
- ährend wir gemeinsam Lieder singen\, die in einer Liedermappe verteilt we
- rden. Wer kennt schon alle Texte?\n\nhttps://windmuehle-siebenbaeumen.de/
-LOCATION:Mühlenstraße 18A\, 23847 Siebenbäumen
-URL:https://windmuehle-siebenbaeumen.de/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Winterhude Christmas Night
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
